@@ -1,0 +1,12 @@
+name,score,grade,passed,score_category,rank
+Emma,95.0,A,True,High,1.0
+Queen,91.0,A,True,High,2.0
+Bob,90.0,A,True,High,3.0
+Alice,85.0,B,True,High,4.0
+Olivia,85.0,B,True,High,4.0
+Mia,81.0,B,True,High,6.0
+Charlie,78.0,B,True,Medium,7.0
+Noah,73.0,C,True,Medium,8.0
+Henry,72.0,C,True,Medium,9.0
+John,67.0,C,True,Medium,10.0
+Kate,49.0,F,False,Low,11.0
